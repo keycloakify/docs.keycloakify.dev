@@ -76,6 +76,18 @@ If [Phase Two](https://phasetwo.io/) manages your Keycloak instance, upload the 
 <figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
+{% tab title="Skycloak" %}
+If [Skycloak](https://skycloak.io) manages your instance, upload the theme JAR from the Theme Library in the dashboard. The Theme Library is available on the Business and Enterprise plans.
+
+1. Open the [Skycloak dashboard](https://app.skycloak.io).
+2. Select your workspace and cluster in the sidebar, then click **Themes** in the cluster navigation.
+3. Click **Upload Theme**.
+4. Upload your JAR file, such as `dist_keycloak/keycloak-theme-for-kc-all-other-versions.jar`. Skycloak accepts `.jar` and `.zip` files up to 50 MB and detects the theme types inside.
+5. Publish the theme, then click **Assign**, pick the realm, and click **Apply theme**.
+
+For the full walkthrough, see the [Skycloak Theme Library setup tutorial](https://skycloak.io/docs/tutorials/theme-library-setup/).
+{% endtab %}
+
 {% tab title="Docker" %}
 One of the most common ways to deploy Keycloak in production is by using the official Docker image.
 
